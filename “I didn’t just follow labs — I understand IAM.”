@@ -1,0 +1,18 @@
+sc-300-identity-access-labs/
+│
+├── README.md
+├── Lab-01-Azure-AD-Users/
+│   ├── overview.md
+│   ├── steps.md
+│   ├── screenshots/
+│   └── notes.md
+│
+├── Lab-02-Groups-RBAC/
+├── Lab-03-Conditional-Access/
+├── Lab-04-MFA-Identity-Protection/
+├── Lab-05-Access-Reviews/
+├── Lab-06-PIM/
+│
+└── evidence/
+    ├── architecture-diagrams/
+    └── reflections.md
